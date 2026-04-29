@@ -1,0 +1,51 @@
+/* ============================================================
+   GLOBAL RESET & BASE
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@700;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-base:        #050d18;
+  --bg-card:        #0a1628;
+  --bg-row-hover:   #0d1f35;
+  --border:         #1e3a5f;
+  --border-mid:     #152840;
+  --accent:         #38bdf8;
+  --accent-dim:     #4a90c4;
+  --text-primary:   #c4dff6;
+  --text-muted:     #2a5070;
+  --text-bright:    #e0f2fe;
+  --pass:           #38bdf8;
+  --fail:           #f87171;
+  --warn:           #fbbf24;
+  --font-mono:      'Share Tech Mono', monospace;
+  --font-display:   'Orbitron', monospace;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg-base);
+  background-image:
+    radial-gradient(ellipse 80% 60% at 50% -10%, #0a2a4a55 0%, transparent 70%),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 39px,
+      #0d1f3520 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 39px,
+      #0d1f3520 40px
+    );
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  min-height: 100vh;
+}
